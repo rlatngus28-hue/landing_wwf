@@ -1,0 +1,70 @@
+/* 반응형 미디어쿼리 규칙 */
+/* @media screen and (min, max 규칙) {실행 선택자와 값} */
+/* index.css 모바일 기본상태 */
+/* 모바일로 시작했기 때문에 responsive.css에선 점점 큰값을 설계하는 순서로 진행 */
+/* 미디어쿼리 규칙 내에서 작성하는 선택자는 해당 규칙 이상일 때 달라지는 디자인 값만 작성 */
+/* 기존(이전 규칙)과 동일한 디자인 모습은 작성하지 않으면 자동으로 유지 */
+/* -------------------------------------------------------------------------------760px 이상일 때 (모바일 ->태블릿) */
+@media screen and (min-width:760px) {
+    /* 선택자 {속성:값; 속성:값;} */
+    #wrap {
+        min-height:1080px;
+    }
+    #wrap .intro {}
+    #wrap .intro .container {height:850PX;}
+    #wrap .intro .container .logo {
+        width:var(--icon-xl);
+        left:60px; top:40px;
+    }
+    #wrap .intro .container .logo img {}
+    #wrap .intro .container .title {
+        font-size:var(--t-font-size-lg);
+        padding-bottom:20px;
+        font-weight:700;
+    }
+    #wrap .intro .container .btn_g {
+        gap:0;
+        position:static;
+        /* absolute 해제 목적의 변경 값 -> relative (포지션 기능을 살리고 싶을 때, z-index, left, top 등 옵션 사용 필요) */
+        /* absolute 해제 목적의 변경 값 -> static (포지션 기능 해제(위 옵션 불가)) */
+        bottom:0;
+    }
+    #wrap .intro .container .btn_g a {
+        font-size:var(--t-font-size-sm);
+        padding:0;
+    }
+    #wrap .intro .container .btn_g a::after {
+        width:8px; height:16px;
+    }
+    #wrap .intro .container .btn_g .sponser_btn {
+        padding:14px 40px;
+    }
+    #wrap .intro .container .btn_g .sponser_qna_btn {
+        padding:6px 20px;
+        position:absolute; right:60px; bottom:60px;
+    }
+}/* e:min-760px */
+/* -------------------------------------------------태블릿 -> 데스크탑 */
+@media screen and (min-width:1120px) {
+    /* 선택자 {속성:값; 속성:값;} */
+    #wrap {}
+    #wrap .intro {}
+    #wrap .intro .container {
+        height:950PX;
+        max-width:1120px; margin:var(--spacing-auto);
+    }
+    #wrap .intro .container .logo {
+        left:0;
+    }
+    #wrap .intro .container .logo img {}
+    #wrap .intro .container .title {font-size:var(--d-font-size-lg);}
+    #wrap .intro .container .btn_g {}
+    #wrap .intro .container .btn_g a {font-size:var(--d-font-size-sm);}
+    #wrap .intro .container .btn_g a::after {}
+    #wrap .intro .container .btn_g .sponser_btn::after {width:14px; height:28px;}
+    #wrap .intro .container .btn_g .sponser_qna_btn::after {width:8px; height:16px;}
+    #wrap .intro .container .btn_g .sponser_btn {}
+    #wrap .intro .container .btn_g .sponser_qna_btn {
+        position:absolute; right:0; bottom:100px;
+    }
+}
