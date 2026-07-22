@@ -10,15 +10,22 @@
     /* 글자크기 */
     --m-font-size-base:1em;/* 내용 */
     --m-font-size-sm:0.875em;/* 버튼 */
+    --m-font-size-ml:1.25em;/* 보조제목 */
     --m-font-size-lg:1.875em;/* 제목 */
+
     --t-font-size-base:1.25em;
     --t-font-size-sm:1em;
+    --t-font-size-ml:2.25em;
     --t-font-size-lg:2.875em;
+
     --d-font-size-base:1.625em;
     --d-font-size-sm:1.375em;
+    --d-font-size-ml:2.875em;
     --d-font-size-lg:3.5em;
+
     /* 행간, 자간, 모서리 */
     --radius-sm:20px;
+    --radius-ml:25px;
 
     /* 크기, 여백 */
         /* 모바일 */
@@ -37,19 +44,19 @@
 }/* e:root */
 
 /* 공통 디자인 class */
-.flex-row-center {
+.flex-row-center {/* 가로 센터 */
     display:flex; flex-flow:row nowrap;
     justify-content:center; align-items:center;
 }
-.flex-row-between {
+.flex-row-between { /* 가로 양 끝 */
     display:flex; flex-flow:row nowrap;
     justify-content:space-between; align-items:center;
 }
-.flex-col-center {
+.flex-col-center { /* 세로 센터 */
     display:flex; flex-flow:column nowrap;
     justify-content:center; align-items:center;
 }
-.flex-col-between {
+.flex-col-between { /* 세로 양 끝 */
     display:flex; flex-flow:column nowrap;
     justify-content:space-between; align-items:center;
 }
